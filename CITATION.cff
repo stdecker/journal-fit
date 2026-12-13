@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "journal-fit: a journal selection assistant for research manuscripts"
+abstract: "Suggests where to submit a manuscript as a tiered shortlist of journals - stretch, realistic and safe - with the evidence behind each placement and the editorial objection each is most likely to raise. Builds journal profiles from live author guidelines rather than from memory, and declines to invent an acceptance probability."
+type: software
+authors:
+  - family-names: Decker
+    given-names: Stephen
+    alias: stdecker
+version: "0.1.0"
+date-released: "2026-12-12"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/stdecker/journal-fit"
+keywords:
+  - "journal selection"
+  - "scholarly publishing"
+  - "manuscript submission"
+  - "research workflow"
+  - "Claude skill"
